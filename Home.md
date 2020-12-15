@@ -5,4 +5,4 @@
 * Database : Mysql
 * Web Client : HTML , Javascript
 * Web Design : CSS, bootstrap 
-* library : jquery, datepicker, chart.js 
+* 그 외 : jquery, datepicker, chart.js 
